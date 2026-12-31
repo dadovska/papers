@@ -2,8 +2,6 @@
 
 **Luís Eduardo Vitorino Gonçalves and ChatGPT**
 
-Correspondence · Luís Eduardo Vitorino Gonçalves · Universidade Federal do Paraná · [goncalves.luis@ufpr.br](mailto:goncalves.luis@ufpr.br)
-
 ## Polynomial reconstruction
 
 ### [Reconstructing Integer Polynomials from Infinite Agreement](polynomial-reconstruction/infinite-agreement.pdf)
@@ -33,3 +31,8 @@ Keep the average saving fixed and bring the average number of representations cl
 *Working draft · 25 October 2026 · 25 pages · PDF*
 
 A dictionary can be infinite even if each prime appears in only a bounded number of entries. This paper determines the sharp error from discarding entries above a cutoff and describes how an optimal transport problem gives the leading constant.
+
+## Correspondence
+
+(L. E. V. Gonçalves) Universidade Federal do Paraná  
+*Email address:* [goncalves.luis@ufpr.br](mailto:goncalves.luis@ufpr.br)
